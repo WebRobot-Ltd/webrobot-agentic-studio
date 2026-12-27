@@ -350,7 +350,7 @@ function Canvas({ chatSlot }: { chatSlot?: ReactNode }) {
         description, category,
         tags: tags.split(',').map((t) => t.trim()).filter(Boolean),
         priceUnit: 'free', priceAmount: 0,
-        locked: false, revenueSharePercent: 0,
+        locked: true, revenueSharePercent: 0,
         requiredCapabilities: ['webrobot_mcp'],
         ipDisclaimerAccepted: true,
       });

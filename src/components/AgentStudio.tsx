@@ -320,7 +320,7 @@ function AgentStudioInner({ chatSlot, editId = null, onSaved, onDeployed }: Agen
   const [localTools, setLocalTools] = useState<LocalTool[]>([]);
   const [priceUnit, setPriceUnit] = useState('free');
   const [priceEur, setPriceEur] = useState('0');
-  const [locked, setLocked] = useState(false);
+  const [locked, setLocked] = useState(true);   // private unless the author opens it
   const [revenueShare, setRevenueShare] = useState('70');
 
   // ── Trading layer (increment 1) ──────────────────────────────────────────
